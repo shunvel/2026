@@ -157,12 +157,6 @@ h2 i{display:none}
 section{padding:84px 0}
 .tile i,.panel h3 i,.tool b i,.list li i,.vital .lab i{color:var(--mut)}
 .card .k{color:var(--mut)}
-.glance .tile{background:none;border:0;border-radius:0;min-height:0;padding:0}
-.glance .tile:hover{transform:none;box-shadow:none}
-.glance{gap:0 32px}
-.glance .tile{border-top:1px solid var(--line);padding:22px 0 26px}
-.glance .tile i{display:none}
-.glance .n,.glance .n.long{font-size:23px}
 #leading .cards,.take{gap:12px 40px}
 #leading .card,.take .card{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:22px 0}
 #leading .card:hover,.take .card:hover,.thesis .row:hover{transform:none;border-color:var(--line)}
@@ -212,7 +206,7 @@ section{padding:84px 0}
   #leading .card,.take .card{padding:20px 0}
 }
 @media(max-width:480px){
-  .glance{gap:0 20px}
+  .glance{grid-template-columns:1fr}
   .tile{min-height:0}
 }
 @media(prefers-reduced-motion:reduce){
