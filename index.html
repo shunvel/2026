@@ -17,7 +17,7 @@
 <meta name="twitter:title" content="Shun · 2026, A Year in Review">
 <meta name="twitter:description" content="What I built, how I led, and what I learned in 2026, plus five predictions for 2027.">
 <meta name="twitter:image" content="https://shunvel.github.io/2026/og-cover.png">
-<meta name="theme-color" content="#0c0d10">
+<meta name="theme-color" content="#0d1016">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230c0d10'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23a9bcd6' stroke-width='2' stroke-dasharray='4 3'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,18 +25,15 @@
 <link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3/dist/tabler-icons.min.css" rel="stylesheet">
 <style>
 :root{
-  --bg:#0c0d10;--s1:#14181f;--s2:#1b212b;--line:#242b36;--line2:#323b48;
-  --tx:#eef1f6;--mut:#9aa3b2;--dim:#626c7d;--acc:#a9bcd6;--acc-dim:#46515f;--warm:#f2b705;
+  --bg:#0d1016;--s1:#151a23;--s2:#1d2430;--line:#28303d;--line2:#3a4454;
+  --tx:#f5f2ec;--mut:#aeb1b8;--dim:#858a94;--acc:#e0a980;--acc-dim:#72533f;--warm:#f2b705;
   --arch:#7f9fd1;--eng:#5fb3a3;--gov:#d0925f;--lead:#a08fcb;--econ:#cfae62;--spec:#c9829f;
   --shadow:0 18px 50px rgba(0,0,0,.28);
+  --g1:#f0c9a4;--g2:#d08a5c;--tint:rgba(224,169,128,.13);--glow:rgba(196,122,76,.17);--glow2:rgba(80,120,190,.12);--ghost:rgba(224,169,128,.055);--lab:#dedcd8;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;color-scheme:dark}
 body{
-  background:
-    radial-gradient(1100px 520px at 8% -8%,rgba(169,188,214,.10),transparent 58%),
-    radial-gradient(900px 480px at 100% 0%,rgba(167,139,250,.07),transparent 52%),
-    var(--bg);
   color:var(--tx);
   font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
   line-height:1.65;
@@ -57,7 +54,7 @@ nav .brand{font-size:14px;font-weight:600;letter-spacing:-.01em;display:flex;ali
 nav .brand i{color:var(--acc);font-size:17px}
 nav .links{display:flex;gap:8px;font-size:13.5px;color:var(--mut)}
 nav .links a{text-decoration:none;padding:7px 11px;border-radius:999px;transition:color .15s,background .15s}
-nav .links a:hover,nav .links a.active{color:var(--tx);background:rgba(169,188,214,.10)}
+nav .links a:hover,nav .links a.active{color:var(--tx);background:rgba(224,169,128,.10)}
 .menu-btn{display:none;background:var(--s1);border:1px solid var(--line);color:var(--tx);width:40px;height:40px;border-radius:10px;align-items:center;justify-content:center;cursor:pointer}
 .menu-btn i{font-size:20px}
 section{padding:68px 0;border-top:1px solid var(--line)}
@@ -70,12 +67,12 @@ p{color:var(--mut)}
 .eyebrow{font-size:14px;font-weight:500;letter-spacing:.04em;color:var(--acc);margin-bottom:22px;display:flex;align-items:center;gap:8px}
 .eyebrow i{font-size:16px}
 .hero{padding-top:88px;padding-bottom:28px;position:relative}
-.hero:after{content:"2026";position:absolute;right:0;top:54px;font-size:clamp(88px,16vw,180px);font-weight:700;letter-spacing:-.06em;color:rgba(169,188,214,.05);pointer-events:none;line-height:1}
+.hero:after{content:"2026";position:absolute;right:0;top:54px;font-size:clamp(88px,16vw,180px);font-weight:700;letter-spacing:-.06em;color:rgba(224,169,128,.05);pointer-events:none;line-height:1}
 .hero .sub{font-size:clamp(17px,2.3vw,22px);color:var(--mut);max-width:720px;margin-top:24px;line-height:1.55}
 .arc{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;font-size:13.5px}
 .arc span{background:var(--s1);border:1px solid var(--line);border-radius:999px;padding:8px 16px;color:var(--mut)}
 .arc b{color:var(--tx);font-weight:600}
-.arc .now{border-color:var(--acc);background:rgba(169,188,214,.14);color:var(--tx);box-shadow:0 0 0 1px var(--acc-dim)}
+.arc .now{border-color:var(--acc);background:rgba(224,169,128,.14);color:var(--tx);box-shadow:0 0 0 1px var(--acc-dim)}
 .arc .now b{color:var(--acc)}
 .lede{font-size:clamp(20px,2.9vw,30px);color:var(--tx);font-weight:500;max-width:840px;line-height:1.35;letter-spacing:-.018em}
 .muted-lede{color:var(--mut);max-width:770px;margin-top:18px;font-size:16.5px}
@@ -155,8 +152,6 @@ footer .nm{color:var(--tx);font-weight:500}
 h2{font-size:clamp(27px,3.6vw,40px);letter-spacing:-.028em;text-transform:none;color:var(--tx);line-height:1.12;margin-bottom:26px}
 h2 i{display:none}
 section{padding:84px 0}
-.tile i,.panel h3 i,.tool b i,.list li i,.vital .lab i{color:var(--mut)}
-.card .k{color:var(--mut)}
 #leading .cards,.take{gap:12px 40px}
 #leading .card,.take .card{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:22px 0}
 #leading .card:hover,.take .card:hover,.thesis .row:hover{transform:none;border-color:var(--line)}
@@ -168,7 +163,23 @@ section{padding:84px 0}
 .thesis .row{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:28px 0;gap:28px}
 .thesis h3{font-size:clamp(20px,2.4vw,26px);letter-spacing:-.02em;line-height:1.25;margin-bottom:8px}
 .thesis p{max-width:720px}
-.thesis .row::before{color:var(--mut);padding-top:6px}
+/* Warm copper accent: title year, icons, heading markers, soft top light */
+body{background:radial-gradient(1000px 620px at 82% -120px,var(--glow),transparent 66%),radial-gradient(760px 520px at -6% 120px,var(--glow2),transparent 64%),var(--bg);background-repeat:no-repeat}
+h1 .yr{color:var(--acc);background:linear-gradient(100deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero:after{color:var(--ghost)}
+h2::before{content:"";flex:0 0 auto;width:4px;height:.82em;border-radius:4px;background:linear-gradient(var(--g1),var(--g2))}
+h2{gap:14px}
+.tile i,.panel h3 i{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:11px;background:var(--tint);color:var(--acc);font-size:20px}
+.panel h3 i{width:32px;height:32px;border-radius:9px;font-size:17px}
+.tool b i,.list li i,.vital .lab i,.card .k,.thesis .row::before{color:var(--acc)}
+.tile:hover,.card:hover,.tool:hover{border-color:var(--acc-dim)}
+.thesis .row::before{font-size:22px;padding-top:2px}
+#leading .card,.take .card{border-top-color:var(--acc-dim)}
+.bar i{background:linear-gradient(90deg,var(--g1),var(--g2))}
+.arc .now{background:var(--tint)}
+nav .links a:hover,nav .links a.active{background:var(--tint)}
+.progress{background:linear-gradient(90deg,var(--g1),var(--g2))}
+#cst text,.cluster text{stroke:var(--s1);fill:var(--lab)}
 /* Phone version of the bubble map: one cluster per swipeable card */
 .jump{display:flex;flex-wrap:wrap;gap:8px}
 .jump button{font:inherit;font-size:13.5px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mut);display:inline-flex;align-items:center;gap:8px;cursor:pointer}
@@ -240,7 +251,7 @@ section{padding:84px 0}
 
 <section class="hero">
   <div class="eyebrow"><i class="ti ti-user-circle"></i><span class="who"><span>Shunmugavel Mariappan (Shun)</span><span class="sep"> · </span><span>Senior Director of Engineering</span></span></div>
-  <h1>2026<br>A year in review</h1>
+  <h1><span class="yr">2026</span><br>A year in review</h1>
   <p class="sub">A look back at what I built, how I led, and what I learned this year, along with the people and causes I gave my time to. This is where I landed, and where I am heading next.</p>
   <div class="arc">
     <span><b>2024</b> · foundations</span>
