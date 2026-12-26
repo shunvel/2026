@@ -157,12 +157,8 @@ h2 i{display:none}
 section{padding:84px 0}
 .tile i,.panel h3 i,.tool b i,.list li i,.vital .lab i{color:var(--mut)}
 .card .k{color:var(--mut)}
-.lead-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin:6px 0 44px}
-.lead-stats .tile,.glance .tile{background:none;border:0;border-radius:0;min-height:0;padding:0}
-.lead-stats .tile:hover,.glance .tile:hover{transform:none;box-shadow:none}
-.lead-stats .tile i{display:none}
-.lead-stats .n{font-size:clamp(46px,6.4vw,76px);letter-spacing:-.045em;line-height:1}
-.lead-stats .l{font-size:16px;margin-top:14px;max-width:280px}
+.glance .tile{background:none;border:0;border-radius:0;min-height:0;padding:0}
+.glance .tile:hover{transform:none;box-shadow:none}
 .glance{gap:0 32px}
 .glance .tile{border-top:1px solid var(--line);padding:22px 0 26px}
 .glance .tile i{display:none}
@@ -191,6 +187,7 @@ section{padding:84px 0}
 .swipe-note{font-size:13px}
 @media(max-width:900px){
   .glance{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .glance .tile:last-child:nth-child(odd){grid-column:1/-1}
 }
 @media(max-width:720px){
   .menu-btn{display:inline-flex}
@@ -215,7 +212,6 @@ section{padding:84px 0}
   #leading .card,.take .card{padding:20px 0}
 }
 @media(max-width:480px){
-  .lead-stats{grid-template-columns:1fr;gap:28px;margin-bottom:32px}
   .glance{gap:0 20px}
   .tile{min-height:0}
 }
@@ -266,12 +262,10 @@ section{padding:84px 0}
 
 <section id="glance" class="reveal">
   <h2><i class="ti ti-sparkles"></i>The year at a glance</h2>
-  <div class="lead-stats">
+  <div class="grid glance">
     <div class="tile"><i class="ti ti-rocket"></i><div class="n">0 → 1</div><div class="l">co-authored a built-to-order AI business plan and its success metrics</div></div>
     <div class="tile"><i class="ti ti-tools"></i><div class="n">8</div><div class="l">open-source tools shipped, plus more than 10 proofs of concept</div></div>
     <div class="tile"><i class="ti ti-pencil"></i><div class="n">90 + 14</div><div class="l">posts and longer essays shared</div></div>
-  </div>
-  <div class="grid glance">
     <div class="tile"><i class="ti ti-trophy"></i><div class="n long">Runner-up</div><div class="l">at the innovation hackathon, after a three-year winning streak</div></div>
     <div class="tile"><i class="ti ti-radar-2"></i><div class="n">7th year</div><div class="l">running our internal Tech Radar</div></div>
     <div class="tile"><i class="ti ti-users"></i><div class="n">5</div><div class="l">engineers mentored</div></div>
@@ -534,10 +528,10 @@ const nodes=[
     const off=(y1-y0-step*(ns.length-1))/2;
     const P=ns.map((d,i)=>({d,r:R(d),x:i%2?212:88,y:y0+off+i*step}));
     let lines='';P.forEach((a,i)=>P.slice(i+1).forEach(b=>{lines+=`<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"/>`;}));
-    const dots=P.map(q=>`<circle cx="${q.x}" cy="${q.y}" r="${q.r}" fill="${C[k]}"/><text class="cnt" x="${q.x}" y="${q.y+5.5}" font-size="16" font-weight="600" fill="#0c0d10">${q.d.n}</text><text class="lbl" x="${q.x}" y="${q.y+q.r+18}" font-size="14" font-weight="500" fill="#dfe4ec" stroke="#14181f" stroke-width="5" stroke-linejoin="round" paint-order="stroke">${q.d.id}</text>`).join('');
+    const dots=P.map(q=>`<circle cx="${q.x}" cy="${q.y}" r="${q.r}" fill="${C[k]}"/><text class="lbl" x="${q.x}" y="${q.y+q.r+18}" font-size="14" font-weight="500" fill="#dfe4ec" stroke="#14181f" stroke-width="5" stroke-linejoin="round" paint-order="stroke">${q.d.id}</text>`).join('');
     return `<article class="cluster"><h3>${name}</h3><svg viewBox="0 0 ${VW} ${VH}" role="img" aria-label="${ns.map(d=>d.id+', '+d.n).join('; ')}" text-anchor="middle" font-family="Inter,sans-serif"><g stroke="#3a4456" stroke-opacity=".6">${lines}</g>${dots}</svg></article>`;
   };
-  host.innerHTML=`<div class="jump" role="group" aria-label="Jump to a cluster">${groups.map(([k,short])=>`<button type="button"><span class="dot" style="background:var(--${k})" aria-hidden="true"></span>${short}</button>`).join('')}</div><div class="swipe" tabindex="0" role="region" aria-label="Theme clusters, swipe sideways">${groups.map(card).join('')}</div><p class="swipe-note">Swipe, or tap a cluster. The number is how often a theme came up.</p>`;
+  host.innerHTML=`<div class="jump" role="group" aria-label="Jump to a cluster">${groups.map(([k,short])=>`<button type="button"><span class="dot" style="background:var(--${k})" aria-hidden="true"></span>${short}</button>`).join('')}</div><div class="swipe" tabindex="0" role="region" aria-label="Theme clusters, swipe sideways">${groups.map(card).join('')}</div><p class="swipe-note">Swipe, or tap a cluster. Bigger bubbles came up more often.</p>`;
   const sw=host.querySelector('.swipe'),cards=[...sw.children],btns=[...host.querySelectorAll('.jump button')];
   const mid=c=>c.offsetLeft+c.offsetWidth/2-sw.clientWidth/2;
   let target=null,timer;
