@@ -17,24 +17,24 @@
 <meta name="twitter:title" content="Shun · 2026, A Year in Review">
 <meta name="twitter:description" content="What I built, how I led, and what I learned in 2026, plus five predictions for 2027.">
 <meta name="twitter:image" content="https://shunvel.github.io/2026/og-cover.png">
-<meta name="theme-color" content="#0b0d13">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230b0d13'/><circle cx='16' cy='16' r='8' fill='none' stroke='%238ab4ff' stroke-width='2' stroke-dasharray='4 3'/></svg>">
+<meta name="theme-color" content="#0c0d10">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230c0d10'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23a9bcd6' stroke-width='2' stroke-dasharray='4 3'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3/dist/tabler-icons.min.css" rel="stylesheet">
 <style>
 :root{
-  --bg:#0b0d13;--s1:#14181f;--s2:#1b212b;--line:#242b36;--line2:#323b48;
-  --tx:#eef1f6;--mut:#9aa3b2;--dim:#626c7d;--acc:#8ab4ff;--acc-dim:#3a4a66;--warm:#f2b705;
-  --arch:#6ea4ff;--eng:#2dd4bf;--gov:#fb923c;--lead:#a78bfa;--econ:#fbbf24;--spec:#f472b6;
+  --bg:#0c0d10;--s1:#14181f;--s2:#1b212b;--line:#242b36;--line2:#323b48;
+  --tx:#eef1f6;--mut:#9aa3b2;--dim:#626c7d;--acc:#a9bcd6;--acc-dim:#46515f;--warm:#f2b705;
+  --arch:#7f9fd1;--eng:#5fb3a3;--gov:#d0925f;--lead:#a08fcb;--econ:#cfae62;--spec:#c9829f;
   --shadow:0 18px 50px rgba(0,0,0,.28);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;color-scheme:dark}
 body{
   background:
-    radial-gradient(1100px 520px at 8% -8%,rgba(138,180,255,.10),transparent 58%),
+    radial-gradient(1100px 520px at 8% -8%,rgba(169,188,214,.10),transparent 58%),
     radial-gradient(900px 480px at 100% 0%,rgba(167,139,250,.07),transparent 52%),
     var(--bg);
   color:var(--tx);
@@ -48,16 +48,16 @@ section[id]{scroll-margin-top:84px}
 img,svg{max-width:100%}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 a{color:inherit}
-.skip{position:absolute;left:16px;top:-48px;background:var(--acc);color:#0b0d13;padding:8px 12px;border-radius:8px;z-index:40;font-weight:600;text-decoration:none}
+.skip{position:absolute;left:16px;top:-48px;background:var(--acc);color:#0c0d10;padding:8px 12px;border-radius:8px;z-index:40;font-weight:600;text-decoration:none}
 .skip:focus{top:12px}
-.progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--acc),#c4b5fd);z-index:30;pointer-events:none}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--acc),#e3eaf3);z-index:30;pointer-events:none}
 nav{position:sticky;top:0;z-index:20;background:rgba(11,13,19,.78);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line)}
 nav .inner{max-width:1080px;margin:0 auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
 nav .brand{font-size:14px;font-weight:600;letter-spacing:-.01em;display:flex;align-items:center;gap:8px;text-decoration:none}
 nav .brand i{color:var(--acc);font-size:17px}
 nav .links{display:flex;gap:8px;font-size:13.5px;color:var(--mut)}
 nav .links a{text-decoration:none;padding:7px 11px;border-radius:999px;transition:color .15s,background .15s}
-nav .links a:hover,nav .links a.active{color:var(--tx);background:rgba(138,180,255,.10)}
+nav .links a:hover,nav .links a.active{color:var(--tx);background:rgba(169,188,214,.10)}
 .menu-btn{display:none;background:var(--s1);border:1px solid var(--line);color:var(--tx);width:40px;height:40px;border-radius:10px;align-items:center;justify-content:center;cursor:pointer}
 .menu-btn i{font-size:20px}
 section{padding:68px 0;border-top:1px solid var(--line)}
@@ -67,15 +67,15 @@ h2{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
 h2 i{font-size:17px;color:var(--acc)}
 h3{font-size:18px;font-weight:600;letter-spacing:-.01em;margin-bottom:6px}
 p{color:var(--mut)}
-.eyebrow{font-size:13px;font-weight:500;letter-spacing:.04em;color:var(--acc);margin-bottom:22px;display:flex;align-items:center;gap:8px}
+.eyebrow{font-size:14px;font-weight:500;letter-spacing:.04em;color:var(--acc);margin-bottom:22px;display:flex;align-items:center;gap:8px}
 .eyebrow i{font-size:16px}
 .hero{padding-top:88px;padding-bottom:28px;position:relative}
-.hero:after{content:"2026";position:absolute;right:0;top:54px;font-size:clamp(88px,16vw,180px);font-weight:700;letter-spacing:-.06em;color:rgba(138,180,255,.05);pointer-events:none;line-height:1}
+.hero:after{content:"2026";position:absolute;right:0;top:54px;font-size:clamp(88px,16vw,180px);font-weight:700;letter-spacing:-.06em;color:rgba(169,188,214,.05);pointer-events:none;line-height:1}
 .hero .sub{font-size:clamp(17px,2.3vw,22px);color:var(--mut);max-width:720px;margin-top:24px;line-height:1.55}
 .arc{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;font-size:13.5px}
 .arc span{background:var(--s1);border:1px solid var(--line);border-radius:999px;padding:8px 16px;color:var(--mut)}
 .arc b{color:var(--tx);font-weight:600}
-.arc .now{border-color:var(--acc);background:rgba(138,180,255,.14);color:var(--tx);box-shadow:0 0 0 1px var(--acc-dim)}
+.arc .now{border-color:var(--acc);background:rgba(169,188,214,.14);color:var(--tx);box-shadow:0 0 0 1px var(--acc-dim)}
 .arc .now b{color:var(--acc)}
 .lede{font-size:clamp(20px,2.9vw,30px);color:var(--tx);font-weight:500;max-width:840px;line-height:1.35;letter-spacing:-.018em}
 .muted-lede{color:var(--mut);max-width:770px;margin-top:18px;font-size:16.5px}
@@ -151,6 +151,44 @@ footer .nm{color:var(--tx);font-weight:500}
 .js .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
 .js .reveal.in{opacity:1;transform:none}
 :focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+/* Refinements: neutral headings, one accent, fewer boxes */
+h2{font-size:clamp(27px,3.6vw,40px);letter-spacing:-.028em;text-transform:none;color:var(--tx);line-height:1.12;margin-bottom:26px}
+h2 i{display:none}
+section{padding:84px 0}
+.tile i,.panel h3 i,.tool b i,.list li i,.vital .lab i{color:var(--mut)}
+.card .k{color:var(--mut)}
+.lead-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin:6px 0 44px}
+.lead-stats .tile,.glance .tile{background:none;border:0;border-radius:0;min-height:0;padding:0}
+.lead-stats .tile:hover,.glance .tile:hover{transform:none;box-shadow:none}
+.lead-stats .tile i{display:none}
+.lead-stats .n{font-size:clamp(46px,6.4vw,76px);letter-spacing:-.045em;line-height:1}
+.lead-stats .l{font-size:16px;margin-top:14px;max-width:280px}
+.glance{gap:0 32px}
+.glance .tile{border-top:1px solid var(--line);padding:22px 0 26px}
+.glance .tile i{display:none}
+.glance .n,.glance .n.long{font-size:23px}
+#leading .cards,.take{gap:12px 40px}
+#leading .card,.take .card{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:22px 0}
+#leading .card:hover,.take .card:hover,.thesis .row:hover{transform:none;border-color:var(--line)}
+#leading .card .k{font-size:20px;letter-spacing:-.015em;text-transform:none;color:var(--tx);margin-bottom:8px}
+#leading .card p{font-size:15.5px}
+.take .card p{font-size:15.5px}
+.take .card b{display:block;font-size:19px;letter-spacing:-.012em;line-height:1.35;margin-bottom:6px}
+.thesis{gap:0}
+.thesis .row{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:28px 0;gap:28px}
+.thesis h3{font-size:clamp(20px,2.4vw,26px);letter-spacing:-.02em;line-height:1.25;margin-bottom:8px}
+.thesis p{max-width:720px}
+.thesis .row::before{color:var(--mut);padding-top:6px}
+/* Phone version of the bubble map: one cluster per swipeable card */
+.jump{display:flex;flex-wrap:wrap;gap:8px}
+.jump button{font:inherit;font-size:13.5px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mut);display:inline-flex;align-items:center;gap:8px;cursor:pointer}
+.jump button[aria-current="true"]{color:var(--tx);background:var(--s2);border-color:var(--line2)}
+.swipe{position:relative;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px;padding:4px 18px;scrollbar-width:none}
+.swipe::-webkit-scrollbar{display:none}
+.cluster{flex:0 0 84%;max-width:360px;scroll-snap-align:center;background:var(--s1);border:1px solid var(--line);border-radius:18px;padding:18px 14px 12px}
+.cluster h3{font-size:17px;margin:0 4px 6px}
+.cluster svg{display:block;width:100%;height:auto}
+.swipe-note{font-size:13px}
 @media(max-width:900px){
   .glance{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -161,18 +199,24 @@ footer .nm{color:var(--tx);font-weight:500}
   nav .inner{position:relative}
   .wrap{padding:0 18px}
   nav .inner{padding:13px 18px}
-  section{padding:48px 0}
+  section{padding:58px 0}
   .hero{padding-top:52px}
   .hero:after{display:none}
   .bar{flex-basis:84px}
-  .thesis .row{gap:14px;padding:18px}
   .panel,.card{padding:20px}
   .vital{flex-wrap:wrap}
   #cst,.hint,.legend{display:none}
-  .cst-mobile{display:grid;gap:12px}
+  .cst-mobile{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+  .eyebrow{align-items:flex-start;line-height:1.5}
+  .eyebrow i{margin-top:2px}
+  .eyebrow .who>span{display:block}
+  .eyebrow .who .sep{display:none}
+  .thesis .row{gap:16px;padding:24px 0}
+  #leading .card,.take .card{padding:20px 0}
 }
 @media(max-width:480px){
-  .glance{grid-template-columns:1fr}
+  .lead-stats{grid-template-columns:1fr;gap:28px;margin-bottom:32px}
+  .glance{gap:0 20px}
   .tile{min-height:0}
 }
 @media(prefers-reduced-motion:reduce){
@@ -205,7 +249,7 @@ footer .nm{color:var(--tx);font-weight:500}
 <div class="wrap" id="top">
 
 <section class="hero">
-  <div class="eyebrow"><i class="ti ti-user-circle"></i>Shunmugavel Mariappan (Shun) · Senior Director of Engineering</div>
+  <div class="eyebrow"><i class="ti ti-user-circle"></i><span class="who"><span>Shunmugavel Mariappan (Shun)</span><span class="sep"> · </span><span>Senior Director of Engineering</span></span></div>
   <h1>2026<br>A year in review</h1>
   <p class="sub">A look back at what I built, how I led, and what I learned this year, along with the people and causes I gave my time to. This is where I landed, and where I am heading next.</p>
   <div class="arc">
@@ -222,16 +266,18 @@ footer .nm{color:var(--tx);font-weight:500}
 
 <section id="glance" class="reveal">
   <h2><i class="ti ti-sparkles"></i>The year at a glance</h2>
-  <div class="grid glance">
+  <div class="lead-stats">
     <div class="tile"><i class="ti ti-rocket"></i><div class="n">0 → 1</div><div class="l">co-authored a built-to-order AI business plan and its success metrics</div></div>
-    <div class="tile"><i class="ti ti-tools"></i><div class="n" data-count="8">8</div><div class="l">open-source tools shipped, plus more than 10 proofs of concept</div></div>
+    <div class="tile"><i class="ti ti-tools"></i><div class="n">8</div><div class="l">open-source tools shipped, plus more than 10 proofs of concept</div></div>
+    <div class="tile"><i class="ti ti-pencil"></i><div class="n">90 + 14</div><div class="l">posts and longer essays shared</div></div>
+  </div>
+  <div class="grid glance">
     <div class="tile"><i class="ti ti-trophy"></i><div class="n long">Runner-up</div><div class="l">at the innovation hackathon, after a three-year winning streak</div></div>
     <div class="tile"><i class="ti ti-radar-2"></i><div class="n">7th year</div><div class="l">running our internal Tech Radar</div></div>
-    <div class="tile"><i class="ti ti-users"></i><div class="n" data-count="5">5</div><div class="l">engineers mentored</div></div>
-    <div class="tile"><i class="ti ti-school"></i><div class="n" data-count="2">2</div><div class="l">village primary schools supported in my hometown</div></div>
-    <div class="tile"><i class="ti ti-book-2"></i><div class="n" data-count="3">3</div><div class="l">leadership programs, plus two books revisited</div></div>
+    <div class="tile"><i class="ti ti-users"></i><div class="n">5</div><div class="l">engineers mentored</div></div>
+    <div class="tile"><i class="ti ti-school"></i><div class="n">2</div><div class="l">village primary schools supported in my hometown</div></div>
+    <div class="tile"><i class="ti ti-book-2"></i><div class="n">3</div><div class="l">leadership programs, plus two books revisited</div></div>
     <div class="tile"><i class="ti ti-walk"></i><div class="n">3.6 km</div><div class="l">walked a day, on the way to a 4 km goal</div></div>
-    <div class="tile"><i class="ti ti-pencil"></i><div class="n">90 + 14</div><div class="l">posts and longer essays shared</div></div>
   </div>
 </section>
 
@@ -467,25 +513,9 @@ document.querySelectorAll('.reveal').forEach(el=>{
   else io.observe(el);
 });
 
-if(!reduce){
-  document.querySelectorAll('[data-count]').forEach(el=>{
-    const end=+el.dataset.count;let n=0;const step=Math.max(1,Math.round(end/18));
-    const tick=()=>{n=Math.min(end,n+step);el.textContent=n;if(n<end)requestAnimationFrame(tick);};
-    el.textContent='0';
-    const once=new IntersectionObserver(es=>{if(es[0].isIntersecting){tick();once.disconnect();}},{threshold:.6});
-    once.observe(el);
-  });
-}
-
 (function(){
 const el=document.getElementById('cst');
-if(typeof d3==='undefined'){
-  el.style.display='none';
-  document.querySelector('.cst-mobile').style.display='grid';
-  document.querySelector('.hint').style.display='none';
-  return;
-}
-const C={arch:'#6ea4ff',eng:'#2dd4bf',gov:'#fb923c',lead:'#a78bfa',econ:'#fbbf24',spec:'#f472b6'};
+const C={arch:'#7f9fd1',eng:'#5fb3a3',gov:'#d0925f',lead:'#a08fcb',econ:'#cfae62',spec:'#c9829f'};
 const nodes=[
 {id:'Agentic AI',g:'arch',n:16},{id:'MCP and protocols',g:'arch',n:8},{id:'Architecture',g:'arch',n:8},
 {id:'AI engineering and evals',g:'eng',n:8},{id:'Open-source tools',g:'eng',n:8},{id:'Reliability and guardrails',g:'eng',n:5},{id:'Harness engineering',g:'eng',n:5},{id:'RAG and retrieval',g:'eng',n:4},
@@ -493,6 +523,43 @@ const nodes=[
 {id:'Engineering leadership',g:'lead',n:13},{id:'The role is changing',g:'lead',n:6},{id:'Culture and teams',g:'lead',n:5},
 {id:'Go to market and pricing',g:'econ',n:9},{id:'Cost and FinOps',g:'econ',n:6},{id:'Unit economics',g:'econ',n:4},
 {id:'AERO and specs',g:'spec',n:4},{id:'Agentic SDLC',g:'spec',n:4}];
+// Phones: one swipeable card per cluster. Native scrolling, no dragging.
+(function(){
+  const host=document.querySelector('.cst-mobile');
+  const groups=[['arch','Agents','Agents and architecture'],['eng','Engineering','Engineering and reliability'],['gov','Governance','Governance and trust'],['lead','Leadership','Leadership and people'],['econ','Economics','Economics and business'],['spec','Specs','Specs and the agentic SDLC']];
+  const VW=300,VH=320;
+  const card=([k,,name])=>{
+    const ns=nodes.filter(d=>d.g===k),R=d=>(8+Math.sqrt(d.n)*7)*1.25;
+    const y0=R(ns[0])+8,y1=VH-R(ns[ns.length-1])-30,step=Math.min(105,(y1-y0)/(ns.length-1));
+    const off=(y1-y0-step*(ns.length-1))/2;
+    const P=ns.map((d,i)=>({d,r:R(d),x:i%2?212:88,y:y0+off+i*step}));
+    let lines='';P.forEach((a,i)=>P.slice(i+1).forEach(b=>{lines+=`<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"/>`;}));
+    const dots=P.map(q=>`<circle cx="${q.x}" cy="${q.y}" r="${q.r}" fill="${C[k]}"/><text class="cnt" x="${q.x}" y="${q.y+5.5}" font-size="16" font-weight="600" fill="#0c0d10">${q.d.n}</text><text class="lbl" x="${q.x}" y="${q.y+q.r+18}" font-size="14" font-weight="500" fill="#dfe4ec" stroke="#14181f" stroke-width="5" stroke-linejoin="round" paint-order="stroke">${q.d.id}</text>`).join('');
+    return `<article class="cluster"><h3>${name}</h3><svg viewBox="0 0 ${VW} ${VH}" role="img" aria-label="${ns.map(d=>d.id+', '+d.n).join('; ')}" text-anchor="middle" font-family="Inter,sans-serif"><g stroke="#3a4456" stroke-opacity=".6">${lines}</g>${dots}</svg></article>`;
+  };
+  host.innerHTML=`<div class="jump" role="group" aria-label="Jump to a cluster">${groups.map(([k,short])=>`<button type="button"><span class="dot" style="background:var(--${k})" aria-hidden="true"></span>${short}</button>`).join('')}</div><div class="swipe" tabindex="0" role="region" aria-label="Theme clusters, swipe sideways">${groups.map(card).join('')}</div><p class="swipe-note">Swipe, or tap a cluster. The number is how often a theme came up.</p>`;
+  const sw=host.querySelector('.swipe'),cards=[...sw.children],btns=[...host.querySelectorAll('.jump button')];
+  const mid=c=>c.offsetLeft+c.offsetWidth/2-sw.clientWidth/2;
+  let target=null,timer;
+  const show=n=>btns.forEach((x,i)=>x.setAttribute('aria-current',i===n?'true':'false'));
+  const mark=()=>{if(target!==null)return;let b=0;cards.forEach((c,i)=>{if(Math.abs(mid(c)-sw.scrollLeft)<Math.abs(mid(cards[b])-sw.scrollLeft))b=i;});show(b);};
+  sw.addEventListener('scroll',()=>requestAnimationFrame(mark),{passive:true});
+  // A tap highlights at once and always lands, even if the smooth scroll is dropped. Touching the cards cancels it.
+  const release=()=>{clearTimeout(timer);target=null;};
+  ['pointerdown','touchstart','wheel','keydown'].forEach(e=>sw.addEventListener(e,release,{passive:true}));
+  btns.forEach((x,i)=>x.addEventListener('click',()=>{
+    release();target=i;show(i);
+    sw.scrollTo({left:mid(cards[i]),behavior:reduce?'auto':'smooth'});
+    timer=setTimeout(()=>{sw.scrollTo({left:mid(cards[i]),behavior:'instant'});target=null;},700);
+  }));
+  mark();
+})();
+if(typeof d3==='undefined'){
+  el.style.display='none';
+  document.querySelector('.cst-mobile').style.display='grid';
+  document.querySelector('.hint').style.display='none';
+  return;
+}
 // Home position of each bubble on a 1032 x 580 canvas, scaled to the real size.
 const HOME={
   'Agentic AI':[900,185],'Architecture':[795,275],'MCP and protocols':[930,315],
@@ -509,7 +576,7 @@ const links=[];
 for(let i=0;i<nodes.length;i++)for(let j=i+1;j<nodes.length;j++)if(nodes[i].g===nodes[j].g)links.push({source:nodes[i],target:nodes[j]});
 const ln=svg.append('g').attr('stroke','#3a4456').attr('stroke-opacity',.45).selectAll('line').data(links).join('line');
 const g=svg.append('g').selectAll('g').data(nodes).join('g').style('cursor','grab');
-g.append('circle').attr('r',r).attr('fill',d=>C[d.g]).attr('fill-opacity',.9).attr('stroke','#0b0d13').attr('stroke-width',2.5);
+g.append('circle').attr('r',r).attr('fill',d=>C[d.g]).attr('fill-opacity',.9).attr('stroke','#0c0d10').attr('stroke-width',2.5);
 const tx=g.append('text').text(d=>d.id).attr('text-anchor','middle').attr('dy',d=>r(d)+16).attr('font-size',12.5).attr('font-weight',500).attr('fill','#c3cad6').attr('font-family','Inter,sans-serif').attr('stroke','#14181f').attr('stroke-width',5).attr('stroke-linejoin','round').attr('paint-order','stroke').style('pointer-events','none');
 
 // Each node reserves a box covering its bubble and its label, so labels never collide.
