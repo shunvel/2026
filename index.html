@@ -127,6 +127,7 @@ p{color:var(--muted)}
 .theme-data li{break-inside:avoid;margin:4px 0}
 .principles{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 38px}
 .principle{padding:20px 0;border-top:1px solid var(--accent-dim)}
+.principle.wide{grid-column:1/-1}
 .principle h3{font-size:19px}
 .principle p{margin:0;font-size:15px;line-height:1.7}
 .clean-list{display:grid;gap:11px;margin:0;padding:0;list-style:none}
@@ -228,24 +229,24 @@ footer .name{color:var(--text);font-weight:650}
 <section id="glance" class="reveal">
  <h2>The year at a glance</h2>
  <div class="grid glance">
-  <article class="tile"><i class="ti ti-rocket" aria-hidden="true"></i><div class="metric">0 → 1</div><div class="metric-label">co-authored a built-to-order AI business plan and its success metrics</div></article>
+  <article class="tile"><i class="ti ti-rocket" aria-hidden="true"></i><div class="metric">0 → 1</div><div class="metric-label">a built-to-order AI business, stood up in 30 days and taken to paying customers</div></article>
+  <article class="tile"><i class="ti ti-trending-up" aria-hidden="true"></i><div class="metric">~40%</div><div class="metric-label">faster delivery, with releases moved from quarterly to sprint-end</div></article>
+  <article class="tile"><i class="ti ti-checklist" aria-hidden="true"></i><div class="metric">~65%</div><div class="metric-label">less test-case effort through AI-in-QA standards</div></article>
   <article class="tile"><i class="ti ti-tools" aria-hidden="true"></i><div class="metric">8</div><div class="metric-label">open-source tools shipped, plus more than 10 proofs of concept</div></article>
-  <article class="tile"><i class="ti ti-pencil" aria-hidden="true"></i><div class="metric">90 + 14</div><div class="metric-label">posts and longer essays shared</div></article>
+  <article class="tile"><i class="ti ti-radar-2" aria-hidden="true"></i><div class="metric">7th year</div><div class="metric-label">of running an internal Tech Radar, which reached 40% org adoption</div></article>
   <article class="tile"><i class="ti ti-trophy" aria-hidden="true"></i><div class="metric long">Runner-up</div><div class="metric-label">at the innovation hackathon, after a three-year winning streak</div></article>
-  <article class="tile"><i class="ti ti-radar-2" aria-hidden="true"></i><div class="metric">7th year</div><div class="metric-label">running our internal Tech Radar</div></article>
   <article class="tile"><i class="ti ti-users" aria-hidden="true"></i><div class="metric">5</div><div class="metric-label">engineers mentored</div></article>
   <article class="tile"><i class="ti ti-school" aria-hidden="true"></i><div class="metric">2</div><div class="metric-label">village primary schools supported in my hometown</div></article>
-  <article class="tile"><i class="ti ti-book-2" aria-hidden="true"></i><div class="metric">3</div><div class="metric-label">leadership programs, plus two books revisited</div></article>
-  <article class="tile"><i class="ti ti-walk" aria-hidden="true"></i><div class="metric">3.6 km</div><div class="metric-label">walked a day, on the way to a 4 km goal</div></article>
+  <article class="tile"><i class="ti ti-pencil" aria-hidden="true"></i><div class="metric">90 + 14</div><div class="metric-label">posts and longer essays shared</div></article>
  </div>
 </section>
 <section id="built" class="reveal">
  <h2>What I built</h2>
  <p class="muted-lede" style="margin-top:0;margin-bottom:25px">My main goal this year was to turn agent engineering from an art into a discipline, and to help shape a way of delivering AI that is judged by its outcomes.</p>
  <div class="grid cards">
-  <article class="card"><div class="kicker">Zero to one</div><h3>A built-to-order AI business</h3><p>I co-authored the business plan and the success metrics for a new way of delivering enterprise AI.</p></article>
-  <article class="card"><div class="kicker">At scale</div><h3>Playbooks for 500+ engineers</h3><p>I wrote our engineering and AI-in-QA standards, and represented more than 500 engineers on the India Engineering Council.</p></article>
-  <article class="card"><div class="kicker">Frameworks</div><h3>AERO and AOA</h3><p><b>AERO</b> is a specification written for agents to run, not for people to read. <b>AOA</b> is how I approach adoption: audit, then optimize, then automate.</p></article>
+  <article class="card"><div class="kicker">Zero to one</div><h3>A built-to-order AI business</h3><p>I co-authored the business plan and success metrics, then stood the business up from 0 to 1 in a <b>30-day transition</b>. It went on to run with <b>paying customers</b> as a new high-margin revenue line.</p></article>
+  <article class="card"><div class="kicker">At scale</div><h3>Playbooks for 500+ engineers</h3><p>The engineering and AI-in-QA standards I wrote lifted delivery velocity by <b>~40%</b>, cut test-case effort by <b>~65%</b>, and moved releases from <b>quarterly to sprint-end</b>.</p></article>
+  <article class="card"><div class="kicker">Frameworks</div><h3>AERO and AOA</h3><p><b>AERO</b>, a specification written for agents to run, took our agent harness from flaky to reliable. <b>AOA</b> (audit, optimize, automate) keeps AI from being the starting point: map the customer's real workflow and strip the waste first, so the model is the last 20%, not the first.</p></article>
  </div>
  <div class="subhead">Open source, in public all year</div>
  <div class="grid projects">
@@ -302,6 +303,7 @@ footer .name{color:var(--text);font-weight:650}
   <article class="principle"><h3>Accountable by design</h3><p>Autonomy is moving fast. Accountability still does not scale without people. So guardrails, audit trails, and clear handoffs come first, not last.</p></article>
   <article class="principle"><h3>Leading by subtraction</h3><p>I spent more time this year on what the team should stop doing than on what they should start. Taking work away is often the higher leverage move.</p></article>
   <article class="principle"><h3>Trilingual</h3><p>I try to stay fluent in three languages at once. The domain, the technology, and the business. It is how I connect an engineering choice to an outcome someone actually cares about.</p></article>
+  <article class="principle wide"><h3>Humbled well</h3><p>Three straight innovation wins can quietly teach a team to defend a title. Placing second this year taught us more about why we had won, and sent us back to building for the problem instead of the trophy.</p></article>
  </div>
 </section>
 <section class="reveal">
